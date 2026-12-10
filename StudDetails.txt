@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+ <head>
+  <title>My details</title>
+ </head>
+ <body>
+  <h1>Name : Kedar Chintalapalli </h1>
+  <h2>Roll Number: 25261A0480 </h2>
+  <h2>Department: Electronics and communication engineerign </h2>
+  <h2>College : Mahatma Gandhi Institute of technology </h2>
+  <h3>Roll Number: 25261A0480 </h3>
