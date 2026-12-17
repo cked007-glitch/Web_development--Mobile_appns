@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+ <head>
+  <link rel="stylesheet" href="neutron.css">
+  <title>Nebula</title>
+ </head>
+ <body>
+  <header class = "header">
+   <h1>Welcome to the Nebula</h1>
+  </header>
+
+  <nav class="nav">
+   <a href="#">Home</a>
+   <a href="#">Planets</a>
+   <a href="#">Solar systems</a>
+   <a href="#">Universe</a>
+  </nav>
+
+ <main class="main-layout">
+  <aside class = "sidebar">
+   <h2>Sidebar</h2>
+   <p>Universe is alot more bigger than you think! Outer space is the near-vacuum expanse beyond Earth's atmosphere—conventionally starting at the Kármán line (100 km / 62 miles up)—filled with sparse plasma, radiation, cosmic dust, and everything from planets to galaxies</p>
+  </aside>
+
+ <section class="content">
+  <h2> Main content</h2>
+  <p> Continue reading more about the Outer Space</p>
+  <div class="planets">
+   <div class="planet">Earth</div>
+   <div class="planet">Mars</div>
+   <div class="planet">Saturn</div>
+  </div>
+ </section>
+</main>
+	
+ </body>
+</html>

@@ -1,0 +1,60 @@
+body{
+ margin : 0;
+ font-family : Arial, sans-serif;
+ background-color : #000000;
+ color: white;
+}
+
+.header{
+ background-color : #ffff00;
+ color : black;
+ text-align : center;
+ padding : 25px;
+}
+
+.nav{
+ background-color : #ffff00;
+ color : black;
+ justify-content : center;
+ padding : 25px;
+ gap : 25px;
+ 
+}
+
+.main-layout{
+ display: grid;
+ grid-template-columns : 1fr 3fr;
+ gap : 20px;
+ padding : 20px;
+}
+
+.sidebar{
+ background-color : black;
+ padding : 20px;
+ border-radius : 10px;
+ border : 1px solid #d5dce5;
+}
+
+.content {
+ background-color : white;
+ padding : 20px;
+ border-radius : 10px;
+ border : 1px solid #d5dce5;
+}
+
+.planets {
+ display : flex;
+ gap : 15px;
+ margin-top : 20px;
+ flew-wrap : wrap;
+}
+
+.planet {
+ background-color : white;
+ color : black;
+ padding : 20px;
+ border-radius : 8px;
+ text-align : center;
+}
+
+

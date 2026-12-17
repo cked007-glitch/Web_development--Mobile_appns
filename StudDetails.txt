@@ -1,6 +1,30 @@
 <!DOCTYPE html>
 <html>
  <head>
+  <style>
+   body {
+  background-color: lightblue;
+  color: black;
+  }
+
+ h1 {
+  color: darkblue;
+ }
+
+ h2, h3 {
+  color: darkslategray;
+ }
+
+ a {
+  color: red;
+ }
+
+ ul, ol {
+  background-color: white;
+  color: black;
+ }
+
+  </style>
   <title>Kedar's College details</title>
  </head>
  <body>
